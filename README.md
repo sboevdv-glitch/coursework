@@ -90,4 +90,8 @@ dotnet ef migrations add <Имя> --project BoardGameJournal --startup-project B
 
 ## Ссылка на репозиторий
 
-<https://github.com/sboevdv-glitch/workWPF>
+<https://github.com/sboevdv-glitch/coursework>
+
+## Отчёт
+
+Пояснительная записка: [docs/Отчет_ИгроТека.docx](docs/Отчет_ИгроТека.docx)
